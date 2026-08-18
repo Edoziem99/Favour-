@@ -1,0 +1,205 @@
+<div class="music-app">
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">♫</div>
+      <span>VIBRA</span>
+    </div>
+
+    <div class="search-box">
+      <span>⌕</span>
+      <input type="text" id="searchInput" placeholder="Search songs, artists...">
+    </div>
+
+    <button class="profile-btn">F</button>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR MUSIC. YOUR MOOD.</p>
+        <h1>Find your next<br><span>favorite sound.</span></h1>
+        <p class="hero-text">
+          Discover fresh music, create playlists and enjoy your favorite artists.
+        </p>
+
+        <button class="primary-btn" id="exploreBtn">
+          Explore Music
+        </button>
+      </div>
+
+      <div class="hero-art">
+        <div class="vinyl">
+          <div class="vinyl-center">♫</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="small-title">TRENDING NOW</p>
+          <h2>Popular Tracks</h2>
+        </div>
+        <button class="see-all">See all</button>
+      </div>
+
+      <div class="music-grid" id="musicGrid">
+
+        <article class="music-card" data-title="Midnight Dreams" data-artist="Luna Ray">
+          <div class="album-art art-one">
+            <span>🌙</span>
+            <button class="card-play">▶</button>
+          </div>
+
+          <div class="track-info">
+            <div>
+              <h3>Midnight Dreams</h3>
+              <p>Luna Ray</p>
+            </div>
+            <button class="like-btn">♡</button>
+          </div>
+        </article>
+
+        <article class="music-card" data-title="Electric Love" data-artist="Nova">
+          <div class="album-art art-two">
+            <span>⚡</span>
+            <button class="card-play">▶</button>
+          </div>
+
+          <div class="track-info">
+            <div>
+              <h3>Electric Love</h3>
+              <p>Nova</p>
+            </div>
+            <button class="like-btn">♡</button>
+          </div>
+        </article>
+
+        <article class="music-card" data-title="Golden Hour" data-artist="Milo">
+          <div class="album-art art-three">
+            <span>☀</span>
+            <button class="card-play">▶</button>
+          </div>
+
+          <div class="track-info">
+            <div>
+              <h3>Golden Hour</h3>
+              <p>Milo</p>
+            </div>
+            <button class="like-btn">♡</button>
+          </div>
+        </article>
+
+        <article class="music-card" data-title="Ocean Eyes" data-artist="Sia Blue">
+          <div class="album-art art-four">
+            <span>🌊</span>
+            <button class="card-play">▶</button>
+          </div>
+
+          <div class="track-info">
+            <div>
+              <h3>Ocean Eyes</h3>
+              <p>Sia Blue</p>
+            </div>
+            <button class="like-btn">♡</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section playlist-section">
+      <div class="section-heading">
+        <div>
+          <p class="small-title">MADE FOR YOU</p>
+          <h2>Your Playlists</h2>
+        </div>
+      </div>
+
+      <div class="playlist-grid">
+
+        <div class="playlist-card playlist-pink">
+          <div class="playlist-icon">💗</div>
+          <div>
+            <h3>Love & Chill</h3>
+            <p>24 songs</p>
+          </div>
+          <button class="playlist-play">▶</button>
+        </div>
+
+        <div class="playlist-card playlist-green">
+          <div class="playlist-icon">🌿</div>
+          <div>
+            <h3>Good Vibes</h3>
+            <p>32 songs</p>
+          </div>
+          <button class="playlist-play">▶</button>
+        </div>
+
+        <div class="playlist-card playlist-purple">
+          <div class="playlist-icon">🎧</div>
+          <div>
+            <h3>Late Night</h3>
+            <p>18 songs</p>
+          </div>
+          <button class="playlist-play">▶</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active">
+      <span>⌂</span>
+      Home
+    </button>
+
+    <button class="nav-item">
+      <span>⌕</span>
+      Search
+    </button>
+
+    <button class="nav-item">
+      <span>♡</span>
+      Favorites
+    </button>
+
+    <button class="nav-item">
+      <span>♫</span>
+      Library
+    </button>
+  </nav>
+
+  <div class="player">
+
+    <div class="now-playing">
+      <div class="mini-art">♫</div>
+      <div>
+        <strong id="currentTitle">Midnight Dreams</strong>
+        <small id="currentArtist">Luna Ray</small>
+      </div>
+    </div>
+
+    <div class="player-controls">
+      <button id="shuffleBtn">⤨</button>
+      <button id="previousBtn">|◀</button>
+      <button class="main-play" id="mainPlay">▶</button>
+      <button id="nextBtn">▶|</button>
+      <button id="repeatBtn">↻</button>
+    </div>
+
+    <div class="progress-area">
+      <span>0:00</span>
+      <input type="range" id="progress" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+
+    <audio id="audioPlayer"></audio>
+
+  </div>
+
+</div>
